@@ -1,8 +1,7 @@
-/.idea/
-/.vscode/
-.DS_Store
-Thumbs.db
+data/orders.json
+data/orders.json.lock
+data/order-*
+.idea/
+.vscode/
 *.log
-/data/*.tmp
-
-/data/orders.json
+.DS_Store
